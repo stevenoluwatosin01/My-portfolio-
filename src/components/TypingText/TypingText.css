@@ -1,0 +1,19 @@
+.typing-text {
+  display: inline-flex;
+  align-items: center;
+}
+
+.typing-text__cursor {
+  display: inline-block;
+  width: 3px;
+  height: 0.9em;
+  margin-left: 4px;
+  background: var(--color-accent);
+  animation: blink 0.9s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
